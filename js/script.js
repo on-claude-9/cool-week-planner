@@ -1,4 +1,3 @@
-
 document.addEventListener("DOMContentLoaded", function () 
 {
     const calendarView = document.getElementById("calendar");
@@ -13,6 +12,7 @@ document.addEventListener("DOMContentLoaded", function ()
         editable: true,
         selectable: true,
         selectMirror: true,
+        eventOverlap: false,
     });
         
         calendar.render();
